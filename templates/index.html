@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Pulse</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
+<body><header><h1>◈ Market Pulse</h1><span>Simulation Mode</span></header>
+<main><h2>Market Prediction Dashboard</h2><p>Technical analysis · simulated prices</p>
+<section class="cards"><article>Current Price<h2 id="price">--</h2><b id="change">--</b></article>
+<article>Trend Signal<h2 id="signal">--</h2></article><article>RSI (14)<h2 id="rsi">--</h2></article></section>
+<section class="panel"><h3>Market Price Chart</h3><svg id="chart" viewBox="0 0 800 260" role="img" aria-label="Simulated price history" preserveAspectRatio="none"></svg></section>
+<section class="panel"><h3>Prediction Analysis</h3><p id="reason">Loading...</p><p>SMA 5: <b id="sma5">--</b> · SMA 20: <b id="sma20">--</b></p><button id="refresh">Refresh Market</button><p id="updated"></p></section>
+<footer>Educational simulation. Not a real market forecast.</footer></main>
+<script src="{{ url_for('static',filename='script.js') }}"></script></body></html>
